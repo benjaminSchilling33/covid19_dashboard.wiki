@@ -1,4 +1,4 @@
-See english version below:
+See english version below.
 
 ## Deutsch:
 
