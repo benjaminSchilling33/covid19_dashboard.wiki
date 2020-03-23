@@ -1,5 +1,3 @@
-# Covid19 Dashboard Datenschutzerklärung (Privacy Policy)
-
 See english version below:
 
 ## Deutsch:
