@@ -4,7 +4,7 @@ See english version below:
 
 ## Deutsch:
 
-Datum des Inkrafttretens: 23. March 2020
+Datum des Inkrafttretens: 23. März 2020
 
 Diese Datenschutzerklärung befasst sich mit folgenden Inhalten:
 
@@ -25,7 +25,7 @@ Mit dieser App werden keine Daten erhoben.
 
 ## English
 
-16. July 2019
+23. March 2020
 
 This data privacy policy covers the following topics:
 
